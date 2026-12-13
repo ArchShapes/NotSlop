@@ -88,6 +88,7 @@ Use visual depth and texture:
 - Random visual effects
 - Repetitive component patterns
 - Inconsistent styling
+- Similar styles for different blocks
 
 ## Implementation Expectations
 
